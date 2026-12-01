@@ -179,7 +179,8 @@ name {
   line-height: 0;
 }
 
-.one img {
+.one img,
+.one video {
   display: block;
   width: 100%;
   height: auto;
@@ -255,7 +256,8 @@ span.highlight {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
-.pub-table tr:hover .one img {
+.pub-table tr:hover .one img,
+.pub-table tr:hover .one video {
   transform: scale(1.06);
 }
 
