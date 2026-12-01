@@ -245,3 +245,20 @@ function setupPlayback(slide) {
     else videos.forEach(v => v.pause());
   }, {threshold: 0.1}).observe(videos[0].closest('.teaser'));
 })();
+
+// BibTeX copy button.
+(() => {
+  const button = document.querySelector('.bibtex-copy');
+  const code = document.getElementById('bibtex-code');
+  if (!button || !code) return;
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      button.textContent = 'Copied';
+    } catch (_) {
+      getSelection().selectAllChildren(code);
+      button.textContent = 'Press Ctrl/⌘+C';
+    }
+    setTimeout(() => {button.textContent = 'Copy';}, 1600);
+  });
+})();

@@ -32,6 +32,11 @@ h1 { margin:0; text-align:center; font-weight:600; }
 .author-list a:hover { text-decoration:underline; }
 .author-list sup { margin-left:2px; font-size:.65em; color:#fff; }
 .author-note { margin:7px 0 0; font-size:12px; color:#aeb9c9; }
+.paper-links { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin:16px 0 0; }
+.paper-link { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:8px 18px; border:2px solid #ffffff80; border-radius:999px; background:#ffffff29; color:#fff; text-decoration:none; font-size:16px; line-height:1.25; font-weight:600; transition:background .18s,border-color .18s; }
+.paper-link svg { width:1.25em; height:1.25em; flex:none; }
+.paper-link:hover { background:#ffffff3b; border-color:#ffffffb3; }
+.paper-link:focus-visible { outline:2px solid #c5b4ff; outline-offset:4px; }
 .teaser { max-width:980px; margin:26px auto 0; }
 .teaser-pair { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:14px; }
 .teaser-label { margin:0 0 9px; text-align:center; font-size:14px; font-weight:600; color:#b9bfc9; }
@@ -114,6 +119,12 @@ main { max-width:var(--content); margin:auto; padding:0 36px; }
 .round-caption { margin:12px 0 0; max-width:100%; text-align:center; font-size:15px; font-style:italic; line-height:1.55; color:#2f3640; }
 .baseline-note { max-width:none; margin:16px auto 0; text-align:center; font-size:13px; line-height:1.7; color:#6b7480; }
 .baseline-note strong { color:#3a414b; font-weight:600; }
+
+/* BibTeX */
+.bibtex-block { position:relative; max-width:860px; margin:0 auto; border:1px solid #e5e8ed; border-radius:14px; background:#fbfcfd; }
+.bibtex-block pre { margin:0; padding:22px 26px; overflow-x:auto; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:14px; line-height:1.65; color:#2f3640; }
+.bibtex-copy { position:absolute; top:12px; right:12px; padding:5px 12px; border:1px solid #dce3e8; border-radius:7px; background:#fff; color:#465564; font-size:12px; cursor:pointer; transition:background .2s,color .2s; }
+.bibtex-copy:hover { background:var(--accent-soft); color:var(--accent-strong); }
 
 /* Playback controls */
 .playback-bar { display:flex; align-items:center; gap:12px; margin-top:22px; border-top:1px solid #e7eaef; padding-top:17px; }
